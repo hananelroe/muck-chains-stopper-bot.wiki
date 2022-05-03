@@ -6,8 +6,13 @@ Welcome to the muck-chains-stopper-bot wiki!
 
 <kbd>prefernces.json</kbd>: here you write your bot's credentials, and control a few settings
 
-<kbd>console.py</kbd>: holds the logic for the console, activated if typing "console" when running <kbd>muckbot.py</kbd>
+<kbd>console.py</kbd>: holds the logic for the console
 
 <kbd>colors.py</kbd>: allows us to control the output's colors more conveniently
 
 <kbd>muckCounter.py</kbd>: just like <kbd>muckbot.py</kbd>, but counts chains instead of replying to them
+
+
+### how to use console control:
+
+type "console" and press <kbd>ENTER</kbd>. you've now entered console mode. try typing "help" for the commands list!, just keep in mind that the bot doesn't run while you are in console mode
