@@ -15,4 +15,4 @@ Welcome to the muck-chains-stopper-bot wiki!
 
 ### how to use console control:
 
-type "console" and press <kbd>ENTER</kbd>. you've now entered console mode. try typing "help" for the commands list!, just keep in mind that the bot doesn't run while you are in console mode
+type "console" and press <kbd>ENTER</kbd>. you've now entered console mode. try typing "help" for the commands list! just keep in mind that the bot doesn't run while you are in console mode
