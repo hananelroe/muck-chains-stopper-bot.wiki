@@ -12,6 +12,7 @@ Welcome to the muck-chains-stopper-bot wiki!
 
 <kbd>muckCounter.py</kbd>: just like <kbd>muckbot.py</kbd>, but counts chains instead of replying to them
 
+**if you want to read the code, I recommend start reading it from the <kbd>main()</kbd> function in <kbd>muckbot.py</kbd>**
 
 ### how to use console control:
 
